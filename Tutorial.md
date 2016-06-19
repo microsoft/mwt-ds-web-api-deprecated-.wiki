@@ -1,5 +1,7 @@
 # How to Interact with your Decision Service (DS) via HTTP
 
+(tutorials about other aspects of the DS are on the main documentation site at [https://github.com/Microsoft/mwt-ds/wiki/Tutorial](https://github.com/Microsoft/mwt-ds/wiki/Tutorial) .
+
 Before you can interact with your Decision Service (DS), you will need the address and password of its HTTP front-end. These correspond to the "Web Service Address" and the "User Token" that are displayed in the summary, after deployment completes. If you picked your own password at the start of deployment, then you will already know it. Otherwise, it will be generated randomly.
 
 ### The Short Version
