@@ -1,4 +1,4 @@
-# Decision Service Front-end HTTP API Reference
+# Front-end HTTP API Reference
 For a less terse introduction to the HTTP API, see the [[Tutorial|tutorial]].
 
 ## Contexts
