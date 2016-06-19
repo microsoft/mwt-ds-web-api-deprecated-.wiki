@@ -4,7 +4,7 @@ Before you can interact with your Decision Service (DS), you will need the addre
 If you are already familiar with contextual bandits and HTTP POST, then all you need to know is in the Front-end HTTP API.
 
 ### The Slightly Longer Version
-* Interactions with the DS always have 3 parts:
+* Interactions with the DS always have 3 parts:  
 1 Send a context.  
 2 Receive a decision, along with an event ID.  
 3 Send the event ID together with a reward that reflects how good the decision was.  
@@ -69,7 +69,7 @@ The reward is sent as the body of the 2nd POST. So the 2nd POST can be achieved 
                 byte[] reward = System.Text.Encoding.ASCII.GetBytes(rewardString);
                 response = wc.UploadData(rewardUri, "POST", reward);
             
-As before, don't forget to convert the POST body to a byte array. The response from the 2nd POST should be empty; you can ignore it.
+As before, don't forget to convert the POST body to a byte array. The response from the 2nd POST should be empty; you can ignore it.  
 And that's it! For your convenience, here is all of the above code collected together:
 
             using System.Net;
