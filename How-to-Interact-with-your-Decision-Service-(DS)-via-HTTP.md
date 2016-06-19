@@ -5,9 +5,9 @@ If you are already familiar with contextual bandits and HTTP POST, then all you 
 
 ### The Slightly Longer Version
 * Interactions with the DS always have 3 parts:  
-1 Send a context.  
-2 Receive a decision, along with an event ID.  
-3 Send the event ID together with a reward that reflects how good the decision was.  
+1. Send a context.  
+2. Receive a decision, along with an event ID.  
+3. Send the event ID together with a reward that reflects how good the decision was.  
 * The DS HTTP API expects the 1st and 3rd parts of the interaction as POST requests. It returns the 2nd part as the response to the 1st POST request. The response to the other POST request is empty and can be ignored.
 * Both POST requests must carry the password in their "Authorization" header.
 * The URL for sending the context is the web service address, appended with a '/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end HTTP API for more details.
