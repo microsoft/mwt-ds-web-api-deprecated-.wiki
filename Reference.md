@@ -1,5 +1,5 @@
 # Front-end HTTP API Reference
-For a less terse introduction to the HTTP API, see the [[Tutorial|tutorial]].
+For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|tutorial]].
 
 ## Contexts
     Request type: POST
