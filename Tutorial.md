@@ -14,11 +14,11 @@ If you are already familiar with contextual bandits and HTTP POST, then all you 
 3. Send the event ID together with a reward that reflects how good the decision was.  
 * The DS HTTP API expects the 1st and 3rd parts of the interaction as POST requests. It returns the 2nd part as the response to the 1st POST request. The response to the other POST request is empty and can be ignored.
 * Both POST requests must carry the password in their "Authorization" header.
-* The URL for sending the context is the web service address, appended with a '/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end HTTP API for more details.
+* The URL for sending the context is the web service address, appended with '/API/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end [[HTTP API Reference]] for more details.
 * The body of the 1st POST should be a context encoded in JSON format, as described on https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON.
 * The response from the 1st POST is a JSON-encoded string, one of whose fields is "Action". Th value of that field is an array of integers, representing decisions ordered from best to worst.
 * The event ID is the value of the response's EventId field. That value is a string.
-* The URL for sending the reward is the web service address, appended with '/reward/', followed by the event ID.
+* The URL for sending the reward is the web service address, appended with '/API/reward/', followed by the event ID.
 * The reward itself is sent as a floating-point number in the body of the 2nd POST. Nothing else should be in that body.
 
 ### The Detailed Version
