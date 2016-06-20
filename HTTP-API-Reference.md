@@ -4,7 +4,7 @@ For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|tuto
     Request type: POST
 
     URL:
-        https://{base}/{decType}
+        https://{base}/API/{decType}
 
     where decType is a decision type.  The 2 possible decision types are 'ranker' and 'policy'.
 
@@ -12,7 +12,7 @@ For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|tuto
     If the decision type is 'policy', then the body is expdected to NOT have _multi features, and the return type is a single int.
 
     Rerequired headers:
-        Authorization: {password}
+        auth: {password}
 
     Body:
         Should be a JSON encoded context, with feature/value pairs, as in 
@@ -45,7 +45,7 @@ For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|tuto
     Request type: POST
 
     URL:
-        https://{base}/reward/{eventID}
+        https://{base}/API/reward/{eventID}
 
     Required headers:
         Authorization: {password}
