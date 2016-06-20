@@ -108,4 +108,4 @@ And that's it! For your convenience, here is all of the above code collected tog
             response = wc.UploadData(rewardUri, "POST", reward);
             
 ### The "Let's Get Serious" Version
-To get the most out of the DS, you need a deeper understanding of how to encode contexts and rewards. Currently, the best summary of this topic is the MWT White Paper.
+To get the most out of the DS, you need a deeper understanding of how to encode contexts and rewards. Currently, the best summary of this topic is the [MWT White Paper](http://research.microsoft.com/en-US/projects/mwt/mwt-intro.pdf).
