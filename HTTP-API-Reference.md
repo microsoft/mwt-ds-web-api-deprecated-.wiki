@@ -1,18 +1,18 @@
 For a less terse introduction to the Front-end HTTP API, see the [[Tutorial|tutorial]].
 
 ## Contexts
-    Request type: POST
+Request type: POST
 
-    URL:
+URL:
+
         https://{base}/API/{decType}
 
-where decType is a decision type.  The 2 possible decision types are 'ranker' and 'policy'.
-
+where decType is a decision type.  The 2 possible decision types are 'ranker' and 'policy'.  
 If the decision type is 'ranker', then the body is expected to have _multi features, and the return type is an array of ints.
-
 If the decision type is 'policy', then the body is expected to NOT have _multi features, and the return type is a single int.
 
 Rerequired headers:
+
         auth: {password}
 
 Body:
@@ -48,10 +48,12 @@ If the decision type is 'policy', then the Action will be a single integer inste
 Request type: POST
 
 URL:
+
         https://{base}/API/reward/{eventID}
 
 Required headers:
-        Authorization: {password}
+
+        auth: {password}
 
 Body:
 
