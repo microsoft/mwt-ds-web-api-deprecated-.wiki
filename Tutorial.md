@@ -5,7 +5,7 @@
 Before you can interact with your Decision Service (DS), you will need the address and password of its HTTP front-end. These correspond to the "Web Service Address" and the "User Token" that are displayed in the summary, after deployment completes. If you picked your own password at the start of deployment, then you will already know it. Otherwise, it will be generated randomly.
 
 ### The Short Version
-If you are already familiar with contextual bandits and HTTP POST, then all you need to know is in the Front-end HTTP API.
+If you are already familiar with contextual bandits and HTTP POST, then all you need to know is in the Front-end [[HTTP API Reference]].
 
 ### The Slightly Longer Version
 Interactions with the DS always have 3 parts:  
@@ -118,4 +118,4 @@ And that's it! For your convenience, here is all of the above code collected tog
             response = wc.UploadData(rewardUri, "POST", reward);
             
 ### The "Let's Get Serious" Version
-To get the most out of the DS, you need a deeper understanding of how to encode contexts and rewards. Currently, the best summary of this topic is the [MWT White Paper](http://research.microsoft.com/en-US/projects/mwt/mwt-intro.pdf).
+To get the most out of the DS, you need a deeper understanding of how to encode contexts and rewards. Currently, the best summary of this topic is the [MWT White Paper](https://github.com/Microsoft/mwt-ds/raw/master/images/MWT-WhitePaper.pdf).
