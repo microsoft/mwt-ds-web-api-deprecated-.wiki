@@ -8,11 +8,13 @@ Before you can interact with your Decision Service (DS), you will need the addre
 If you are already familiar with contextual bandits and HTTP POST, then all you need to know is in the Front-end HTTP API.
 
 ### The Slightly Longer Version
-* Interactions with the DS always have 3 parts:  
+Interactions with the DS always have 3 parts:  
 1. Send a context.  
 2. Receive a decision, along with an event ID.  
 3. Send the event ID together with a reward that reflects how good the decision was.  
-* The DS HTTP API expects the 1st and 3rd parts of the interaction as POST requests. It returns the 2nd part as the response to the 1st POST request. The response to the other POST request is empty and can be ignored.
+
+Here is how the DS HTTP API arranges these parts into HTTP messages:
+* It expects the 1st and 3rd parts of the interaction as POST requests. It returns the 2nd part as the response to the 1st POST request. The response to the other POST request can be ignored.
 * Both POST requests must carry the password in their "auth" header.
 * The URL for sending the context is the web service address, appended with '/API/' and the decision type. Our running example in this tutorial uses action-dependent features, with a 'ranker' decision type. Contexts without action-dependent features can be used with the 'policy' decision type. See the Front-end [[HTTP API Reference]] for more details.
 * The body of the 1st POST should be a context encoded in JSON format, as described on https://github.com/JohnLangford/vowpal_wabbit/wiki/JSON.
@@ -34,8 +36,8 @@ Both POST requests must carry the password in their header. For example, if your
                 var wc = new WebClient();
                 wc.Headers.Add("Authorization", myPassword);
             
-The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'ranker'. For example, if your web service address is http://app123-webapi-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
-            readonly string baseUrl = "http://app123-webapi-jvj7wdddvsdwe.azurewebsites.net";
+The next piece of information to encode is the URL to which the POST will be sent. For sending the context (1st POST), the web service address must be appended with a '/' followed by the decision type. For the present purposes, the decision type is always 'ranker'. For example, if your web service address is http://app123-mc-jvj7wdddvsdwe.azurewebsites.net, then you can encode it like this:
+            readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
             readonly string contextType = "ranker";
             string contextUri = string.Format(CultureInfo.InvariantCulture, "{0}/API/{1}", baseUrl, contextType);
         
@@ -85,7 +87,7 @@ And that's it! For your convenience, here is all of the above code collected tog
             // set up
             var wc = new WebClient();
             wc.Headers.Add("Authorization", myPassword);
-            readonly string baseUrl = "http://app123-webapi-jvj7wdddvsdwe.azurewebsites.net";
+            readonly string baseUrl = "http://app123-mc-jvj7wdddvsdwe.azurewebsites.net";
 
             // send context
             readonly string contextType = "ranker";
