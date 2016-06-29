@@ -8,7 +8,7 @@ Before you can interact with your Decision Service (DS), you will need the addre
 If you are already familiar with contextual bandits and HTTP POST, then all you need to know is in the Front-end [[HTTP API Reference]].
 
 ### The Slightly Longer Version
-Interactions with the DS always have 3 parts:  
+Each interaction with the DS has 3 parts:  
 1. Send a context.  
 2. Receive a decision, along with an event ID.  
 3. Send the event ID together with a reward that reflects how good the decision was.  
